@@ -64,17 +64,9 @@ div {
 }
 ```
 
-With the minimum requirements complete, the output should resemble:
-
-<img src="https://i.imgur.com/K8eVbuC.png">
-
-#### Hints
-
-- If a component accepts a prop, that prop must be passed to it by the component that renders it, in other words, parent components pass props to their children components.
-
-## Bonus
-
 Style the components to make the output look like a floor plan:
+
+- use css modules
 
 <img src="https://i.imgur.com/AHq1tCF.png">
 
