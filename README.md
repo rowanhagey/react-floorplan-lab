@@ -35,15 +35,6 @@ In the _Intro to JSX_ lesson, you saw the following React basics:
    | `<Oven>`       | Renders the text "Oven"                                                                                                                                                                                                                                                           |
    | `<Sink>`       | Renders the text "Sink"                                                                                                                                                                                                                                                           |
 
-Add the following CSS inside of **styles.css** to style each component's wrapping `<div>` to make it easier to visualize the components:
-
-```css
-div {
-  border: 1px solid grey;
-  margin: 5px;
-  padding: 5px;
-}
-```
 
 Style the components to make the output look like a floor plan:
 
