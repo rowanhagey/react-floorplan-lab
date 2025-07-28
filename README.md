@@ -1,6 +1,4 @@
-<img src="https://i.imgur.com/fx2orT2.png">
-
-# Floor Plan Lab
+![Floor Plan Lab](assets/banner.png)
 
 ## Intro
 
