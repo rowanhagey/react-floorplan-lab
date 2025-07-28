@@ -23,26 +23,7 @@ In the _Intro to JSX_ lesson, you saw the following React basics:
 
 1. Define each component in its own file. The naming convention to use for a component's file is UpperCamelCase, for example, a `<CodeSandbox>` component's file would be named `CodeSandbox.tsx`
 
-2. Export each component from its module. For example:
-
-   ```js
-   // CodeSandbox.tsx
-
-   import React from "react";
-
-   function CodeSandbox(props) {
-     return (
-       <div>
-         <h1>CodeSandbox</h1>
-       </div>
-     );
-   }
-
-   // Must export the component's function (or class)
-   export default CodeSandbox;
-   ```
-
-3. Define the following components as functions and code them such that they fulfill their responsibilities:
+2. Define the following components as functions and code them such that they fulfill their responsibilities:
 
    | Component      | Responsibilities                                                                                                                                                                                                                                                                  |
    | -------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
