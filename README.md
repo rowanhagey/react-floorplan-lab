@@ -45,3 +45,5 @@ Style the components to make the output look like a floor plan:
 
 
 ## Solution
+
+- In the solution branch, Don't Peak!
