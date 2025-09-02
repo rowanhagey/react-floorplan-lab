@@ -13,9 +13,10 @@ In the _Intro to JSX_ lesson, you saw the following React basics:
 
 ## Set Up
 
-```
-    npm create vite@latest
-```
+1. clone this repo
+2. `npm create vite@latest react-floorplan -- --template react-ts` 
+3. `docker-compose up --build` to start the server
+
 
 ## Minimum Requirements
 
