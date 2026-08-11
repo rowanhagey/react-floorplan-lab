@@ -38,7 +38,7 @@ Define the following components as functions and code them so they fulfill their
 
 Style the components to make the output look like a floor plan. Use CSS Modules for the styling rather than a single global stylesheet, so each component's styles stay scoped to that component.
 
-<img src="https://i.imgur.com/AHq1tCF.png">
+![React floor plan UI](./assets/img.png)
 
 #### Solution
 
