@@ -1,0 +1,10 @@
+.floorPlan {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around; /* or space-between, space-evenly */
+  gap: 10px;
+  padding: 16px;
+  border: 3px solid #222;
+  width: 100%;
+  box-sizing: border-box;
+}
